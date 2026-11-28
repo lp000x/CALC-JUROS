@@ -9,24 +9,58 @@ body{
     height: 100vh;
 }
 
+header{
+    background-color: black;
+    color: white;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    border-radius: 0px 5px 5px;
+    box-shadow: 12px 12px 12px rgba(0, 0, 0, 0.438);
+}
+
 form{
     margin-top: 15px;
+    width: 75%;
 }
+
+span{
+    padding: 6px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+.oculto{
+    display: none;
+}
+
+.exibir{
+    width: 75%;
+}
+
 
 #calc{
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    height: 100vh;
 }
 
-#campos{
+#container-campos{
     display: flex;
+    flex-direction: column;
     background-color: white;
     border-radius: 15px;
     box-shadow: 1px 13px 13px rgba(0, 0, 0, 0.322);
     padding: 20px;
+    height: 300px;
+}
+
+#campos{
+    display: flex;
+
 }
 
 #descTaxaJur{
@@ -40,6 +74,14 @@ form{
     height: 150px;
     margin-top: 12px;
     margin-bottom: 12px;
+}
+
+#tempo{
+    width: 369px;
+}
+
+#taxaJuros{
+    width: 366px;
 }
 
 #inserirTaxaAnual{
@@ -62,12 +104,34 @@ form{
     cursor: pointer;
 }
 
+.checkboxOp{
+    display: inline-flex;
+    flex-direction: column;
+    width: 75px;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+}
+
+.resultadosExibir{
+    display: flex;
+    flex-direction: column;
+    margin-right: 10px;
+    width: 300px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
 #botao{
     width: 430px;
     height: 40px;
     background-color: black;
     color: white;
-    margin-top: 20px;
+    margin-top: 40px;
     border-radius: 15px;
     border-style: hidden;
 }
@@ -78,6 +142,13 @@ form{
 
 #lado1{
     margin-right: 20px;
+    width: 450px;
+   
+}
+
+.inps{
+    width: 450px;
+    height: 30px;
 }
 
 #valIn{
@@ -86,6 +157,8 @@ form{
 
 #lado2{
     margin-left: 20px;
+    width: 450px;
+    
 }
 
 #taxJur{
@@ -94,10 +167,10 @@ form{
 
 #resultado{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    width: 300px;
-    height: 100px;
+    width: 100%;
+    height: 130px;
     margin-top: 30px;
     background-color: white;
     border-radius: 15px;
@@ -112,6 +185,8 @@ form{
     min-width: 320px;
 }
 
+
+
 @media (max-width: 720px) {
 
     h1{
@@ -120,10 +195,49 @@ form{
     }
 
     form{
-        margin-top: 15px;
+        align-self:flex-start;
+        width: 100%;
     }
+
     p{
         font-size: 1.5em;
+    }
+
+    .inps{
+        width: 200px;
+    }
+
+    #taxaJuros{
+        width: 200px;
+    }
+
+    #tempo{
+        width: 200px;
+    }
+
+    #tempoOptNome{
+        width: 80px;
+    }
+    
+    #optMes{
+        width: 80px;
+    }
+
+    #optAno{
+        width: 80px;
+    }
+
+
+    #tempoNome{
+        width: 80px;
+    }
+
+    #optTempoMes{
+        width: 80px;
+    }
+
+    #optTempoAno{
+        width: 80px;
     }
 
     input{
@@ -135,6 +249,12 @@ form{
         font-size: 1.5em;
         width: 120px;
         margin: 0 auto;
+        margin-top: 15px;
+    }
+
+    #container-campos{
+        width: 100%;
+        height: 450px;
     }
 
     #campos{
@@ -146,6 +266,7 @@ form{
         padding: 20px;
     }
 
+
     #lado2{
         margin-left: 0px;
         margin-top: 15px;
@@ -155,17 +276,27 @@ form{
     }
 
     #descTaxaJur{
-    background-color: white;
-    border-radius: 15px;
-    box-shadow: 1px 13px 13px rgba(0, 0, 0, 0.322);
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    width: 430px;
-    height: 210px;
-    margin-top: 12px;
-    margin-bottom: 12px;
-}
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 1px 13px 13px rgba(0, 0, 0, 0.322);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        height: 210px;
+        margin-top: 15px;
+    }
+
+    #exibirResultados{
+        width: 100%;
+    }
+
+    #resultado{
+        display: flex;
+        flex-direction: column;
+        height: 400px;
+    }
+
 }
 
 
