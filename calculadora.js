@@ -49,7 +49,7 @@ const exibeOpcoes = (condicao, campo1) => {
         campo1.className = "oculto"
     } else if (condicao === true) {
         campo1.className = "exibir"
-        campo2.className = "exibir"
+       // campo2.className = "exibir"
     }
 }
 
